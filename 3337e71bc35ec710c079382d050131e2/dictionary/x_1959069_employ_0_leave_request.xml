@@ -25,6 +25,7 @@
         <element label="Employee" max_length="32" name="employee" reference="sys_user" type="reference"/>
         <element label="End Date" max_length="40" name="end_date" type="glide_date"/>
         <element label="Reason" max_length="40" name="reason" type="string"/>
+        <element label="Reason" max_length="40" name="reaso0" type="string"/>
         <index name="index">
             <element name="employee"/>
         </index>
