@@ -1,0 +1,736 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=479000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Automates the leave request approval process</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>employee_leave_approval</internal_name>
+        <label_cache>[{"name":"Created_1.current","label":"Trigger - Record Created➛Leave Request Record","reference":"x_1959069_employ_0_leave_request","reference_display":"Leave Request","type":"reference","base_type":"reference","usedInstances":{"de104d2a-28bd-4ed8-8af9-63d2b39876c7":["record"]},"attributes":{}},{"name":"{{static.6816f79cc0a8016401c5a33be04be441}}","label":"System Administrator","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"de104d2a-28bd-4ed8-8af9-63d2b39876c7":["approval_conditions"]}}]</label_cache>
+        <master_snapshot>bed2a573c3de8b10c079382d050131dc</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Employee Leave Approval </name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>9f015cefc3920b10c079382d0501313f</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-01 08:14:41</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>dd01e1f3c39e8b10c079382d05013116</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>Employee Leave Approval </sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Employee Leave Managment" source="x_1959069_employ_0">3337e71bc35ec710c079382d050131e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Leave Managment">3337e71bc35ec710c079382d050131e2</sys_scope>
+        <sys_update_name>sys_hub_flow_dd01e1f3c39e8b10c079382d05013116</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-01 08:22:44</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>37d22973c3de8b10c079382d05013171</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=dd01e1f3c39e8b10c079382d05013116"/>
+    <sys_variable_value action="delete_multiple" query="document_key=dd01e1f3c39e8b10c079382d05013116"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_1959069_employ_0_leave_request">^EQ<item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-31 07:46:48</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>9f015cefc3920b10c079382d0501313f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Employee Leave Managment">3337e71bc35ec710c079382d050131e2</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 07:46:48</sys_updated_on>
+        <table>x_1959069_employ_0_leave_request</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>dd01e1f3c39e8b10c079382d05013116</identifier>
+        <identifier_type>flow</identifier_type>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-01 08:22:43</sys_created_on>
+        <sys_id>dfd2e573c3de8b10c079382d050131a8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-01 08:22:43</sys_updated_on>
+        <trigger display_value="">9f015cefc3920b10c079382d0501313f</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=dd01e1f3c39e8b10c079382d05013116^sys_idNOT INdfd2e573c3de8b10c079382d050131a8"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=dd01e1f3c39e8b10c079382d05013116"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=dd01e1f3c39e8b10c079382d05013116^sys_idNOT IN2901a97bc39e8b10c079382d05013133"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>dd01e1f3c39e8b10c079382d05013116</id>
+        <name>Employee Leave Approval </name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-01 08:14:41</sys_created_on>
+        <sys_id>2901a97bc39e8b10c079382d05013133</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-01 08:14:41</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=2901a97bc39e8b10c079382d05013133"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=dd01e1f3c39e8b10c079382d05013116^sys_idNOT INa611e1b7c39e8b10c079382d050131f5,ba1121bbc39e8b10c079382d0501317f"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Employee Leave Approval ">dd01e1f3c39e8b10c079382d05013116</model>
+        <model_id>dd01e1f3c39e8b10c079382d05013116</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_dd01e1f3c39e8b10c079382d05013116</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-01 08:15:02</sys_created_on>
+        <sys_id>a611e1b7c39e8b10c079382d050131f5</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Employee Leave Managment">3337e71bc35ec710c079382d050131e2</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-01 08:22:39</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=a611e1b7c39e8b10c079382d050131f5"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Employee Leave Approval ">dd01e1f3c39e8b10c079382d05013116</model>
+        <model_id>dd01e1f3c39e8b10c079382d05013116</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_dd01e1f3c39e8b10c079382d05013116</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-01 08:15:03</sys_created_on>
+        <sys_id>ba1121bbc39e8b10c079382d0501317f</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Employee Leave Managment">3337e71bc35ec710c079382d050131e2</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-01 08:22:39</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=ba1121bbc39e8b10c079382d0501317f"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=dd01e1f3c39e8b10c079382d05013116"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=dd01e1f3c39e8b10c079382d05013116"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=dd01e1f3c39e8b10c079382d05013116^sys_idNOT IN1211a97bc39e8b10c079382d0501318a"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Employee Leave Approval ">dd01e1f3c39e8b10c079382d05013116</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-01 08:15:01</sys_created_on>
+        <sys_id>1211a97bc39e8b10c079382d0501318a</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-01 08:22:40</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY227jNhD9FUFPLeACuvgS5W3rZNEAaYLa3vYhSAVKGtpCacorUUrcRf69Q90sS7Lja+q8BDBJcc4cnjlD5umHyogDTL1WJ8RhoHZUnwsIOWGT5QJwWMhhm5O5nJsT7hERhEv1WoQxdFQaBvMJzBeMCFxMCYtwMAg9CNVrvaMmhMUwXkZ3Hu6E36fb5Huq+TT+frV1q2dpfcuWWwVLW7MZkATsEL7HEAlc6vkRBln+mX9xL6eVUTntznzmhcDV66fnjrogIQYSEsSP2pTArOy1lJWHLDdfYnSpSywDNNfUTcPQNOOqqzt909ENzySgabiuzlctJ9FC24oQeBXAPfBKrhqMhkC8R86W5YoZHkjG3py8Rv6/uPuVJtdRwKxcyObKn3bOVDbszgLfhceF8AOejWQ4s8mAxXP+kOGXHAMlMRMFxzgSR7gfLCRkCSJHRMez4GVUBPzq8zS7fJIFLmHlLyJE6DuxgEgeBfUZHoqdcRMFcZiiH90OH0c39l9fJsPfbkf26HY8Gd0NJ7c36lual/09ljtmCHMsdpbOWymMrz4weYA8njuIpqNGbugvxBdX+EmhzLfOSu3DgHt+ykpD8W4xFa0rvsh+m+Q1baPo3UrEQvh/3/7R1HY2eJiih1XsqaL7fUI8IBsU7dCKoquctIAWLfRU896m7XxkF3F3Ne1/knduaYeqex54wG5W26k4OZ2i3n2+iIVk64VwEdkisInn2RUe5VLE9J7cs9ze3tV2GHP8wC7Po6nwlLaSv3sfPfT6Ceuz4CbdEufpfb7lKOZKgAeHfxQ3DpEaoRSOR+/mZJozSsfAwBUVEdBvUfXX734U+XxaQV0GTTloxCzDoZiUIqUsdnRk8OdTlneT9KRGZq3MD6/x4vTS+tZ1Sh2ghjaQ1a1rpkN1baD1CPVMTXONSn03IW7ELmpCOUud71flUSpRtoMg68Tn4LVqjewkrmRdmQUJUji5mQxPA00/ETRDQquZormXK5ZizYZv1jW7LbUT3xWIlxD8wtvVHHf0RcqCFzTkAzzRIe4/0zCIuVc3Kbmn4nNltUL5Kefv5xP6Iw1C2A5gfcUlOeOK9kK4hC/P5okm1R0LuqChFZrogk7PshyXGJQO+gMw9JonrsC1Iv4UXviOBpM2EW/yxVY5JW0q3MMRjwDYcMe9AR7vi7lcW10xm/sc/vcyA24j1NBmfvpyrtnglPkeFHOn9YBG6GRV9afygfs8KRmdXlluTx8M3AG+etAFaBcconeNHrEGffOqV3OBBrxt0EULWx/yFoqWUQpkg0N8y6Yu69l/TilHIIRsXPv3c4433vQbkgWp9FR5LEpqNEGoPAT8l7vVOmUM2CrTB/GpGvsuKOTBKueF4QRi1rhZYOhfcXwttLyRbmDl4p5kNZEk67me6UkG3aueRc1246FWm/GsIG4Gf/EXkR3rJtlYgW03kl3LIGmtpo1XiAOEXRNP9W6x5fJzKlL0k5NinI8U8+gLV1GhG9+hh4D9RI0tvW0c091kTLADWrX0m0DBCQWDKD5V8v9Pgqc4S0XMAClleLPGgIqMfqyXV3tLE0qp4I8Fkt3VGz0Oh5X8WnV57asmhY94QYM3IL2eueHubNVf0G0w38ni4pvZ3rWStJXe1o623771PVt7WkXI6zrZsVudNOv2lnVc1q1N672sj29H297/LSgutNE8/wfJEbtY8B8AAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=dd01e1f3c39e8b10c079382d05013116^sys_idNOT IN7bc1a97bc39e8b10c079382d0501317e"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Employee Leave Approval ">dd01e1f3c39e8b10c079382d05013116</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-01 08:18:07</sys_created_on>
+        <sys_id>7bc1a97bc39e8b10c079382d0501317e</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Employee Leave Managment">3337e71bc35ec710c079382d050131e2</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-01 08:24:42</sys_updated_on>
+        <ui_id>de104d2a-28bd-4ed8-8af9-63d2b39876c7</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Yy27bOBT9FUNrx0NZD0veBTECtOgDSNJu4kCgqKuEA1pSRSqNR/C/90qiHrUT155xF5l0E4D3xXOvzxHJ3JYGj4y5MfPiKfj+lIQmIRYhnsOIZ0FozdyZRRkxxkZCV4CRObA0j3D9SEVRGcryIgeqIArMCSvyHBK12aA/4jITdP1Vh6GFPXARod+Y396NjYzmWFFBbszLLdehkAQNQWDoVYtpG6NaZ9U6SlmxQlwBb40fdOZCe0bvFujBpAoOGRvwpCCJAHHEVEgYGyuaRFSl+dqYq7xAA/YcfU7Euot44Ilq+lzRJ8n/wY2taRUXAzbG9Ay6ZaDn05jjBVX0GiszVeTduFLOQDYjiSCmhVAXQ1sT8DlTPE2aFEVD0Wanolgln5qBGF2Bwc9RSAQBWdVnhbxpK75+SL9ftSAveVJPRLcoUkZFt6JK5TwsVAWnNEBAPeIVzTKe3AdZnj7yOhmhrCb3AheTWKTfcU/J75MJZRXuCU6VTi7RvqjNX2nOqyY+YhlM3owNuZYXgkrZt4IzDL4VFZKmMd1CUE+hGUGVx3KeqXPc5RE05s1Y0z1ke7nFeio15Xq2PwWm7/jE9QNYZSJdByQQQB8hyOFbAVLtEv9D5R5dde7jVHAA0lYFNxrqFnKtgXoZ1L6fJVCnjT41Dq0Ac78CtKWXQMOdZxTgkVekAN3Wq5fAr9gPtms5+GcWW8ScmsQD1/OYTyjzXNexrZ5DiAB7oALZTSXW7nUghqweneu40S79Xw48TggHgG6F0G1y1aJ+sR0tDok/Y3K/JYzr1qhFMT1SFC+fC6b7lmRR8JutKTeWnTn/Hv1U231JOPLvXcUjdxq6PvGisygm4ZntWc4ZZUDOwDUdcCKXOab1GzRHzH3f8ch7hqQxBzG8aLWOXY0NPMeJ6gBUO6K61LBegqslVS+fO2/q/K3z5nTS8gh5Tdp6S5cutpdsMDh2/k6LPHlGAdhT1a7cVcDAc5wCDgDVKuB9g2pbANtg/w3/rT/8///z33b2Um1wde++qSxNIl4hlgMVNF9ikOdCfLktS6mo4mzieqYbz3zGCPWI6drEZA61rBCIHYJtm5vN3a5s/kup43R2QPPda74QIH81DK2y/kank4ZK6++B2qnVZp/qff/KxPZW3jdsL9div+dWVOCAqBo+8Mul0cBeGvOlkaQJLI3x0qiigopctRkjEFznqG1ludk0liKnuoA5WPbZEV3LOlKyB4iQm7X1J0tQi0HbT/HftANm0upvUcBo0Qxld0ztg6nF2cyF75xy1zqgrvTXDR+eds7JTjv7j/xO8TwKugcEHmX49TuhJu9+ANTqxL1iFgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=7bc1a97bc39e8b10c079382d0501317e"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=dd01e1f3c39e8b10c079382d05013116"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=dd01e1f3c39e8b10c079382d05013116"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=dd01e1f3c39e8b10c079382d05013116"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=dd01e1f3c39e8b10c079382d05013116"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_dd01e1f3c39e8b10c079382d05013116</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-01 08:15:03</sys_created_on>
+        <sys_id>0f1121bbc39e8b10c079382d050131ab</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Employee Leave Managment" source="x_1959069_employ_0">3337e71bc35ec710c079382d050131e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Leave Managment">3337e71bc35ec710c079382d050131e2</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-01 08:15:03</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_dd01e1f3c39e8b10c079382d05013116</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-01 08:15:03</sys_created_on>
+        <sys_id>ba1121bbc39e8b10c079382d0501317b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Employee Leave Managment" source="x_1959069_employ_0">3337e71bc35ec710c079382d050131e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Leave Managment">3337e71bc35ec710c079382d050131e2</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-01 08:15:03</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_dd01e1f3c39e8b10c079382d05013116"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_dd01e1f3c39e8b10c079382d05013116"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Automates the leave request approval process</description>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>employee_leave_approval</internal_name>
+        <label_cache>[{"name":"Created_1.current","label":"Trigger - Record Created➛Leave Request Record","reference":"x_1959069_employ_0_leave_request","reference_display":"Leave Request","type":"reference","base_type":"reference","usedInstances":{"de104d2a-28bd-4ed8-8af9-63d2b39876c7":["record"]},"attributes":{}},{"name":"{{static.6816f79cc0a8016401c5a33be04be441}}","label":"System Administrator","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"de104d2a-28bd-4ed8-8af9-63d2b39876c7":["approval_conditions"]}}]</label_cache>
+        <master>true</master>
+        <name>Employee Leave Approval </name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Employee Leave Approval ">dd01e1f3c39e8b10c079382d05013116</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-01 08:22:41</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>bed2a573c3de8b10c079382d050131dc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Employee Leave Managment">3337e71bc35ec710c079382d050131e2</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-01 08:22:41</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=bed2a573c3de8b10c079382d050131dc"/>
+    <sys_variable_value action="delete_multiple" query="document_key=bed2a573c3de8b10c079382d050131dc"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=bed2a573c3de8b10c079382d050131dc"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=bed2a573c3de8b10c079382d050131dc^sys_idNOT IN7ed2a573c3de8b10c079382d050131de"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>bed2a573c3de8b10c079382d050131dc</id>
+        <name>Employee Leave Approval </name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-01 08:22:41</sys_created_on>
+        <sys_id>7ed2a573c3de8b10c079382d050131de</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-01 08:22:41</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=7ed2a573c3de8b10c079382d050131de"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=bed2a573c3de8b10c079382d050131dc^sys_idNOT IN43d2e573c3de8b10c079382d05013134,f6d2a573c3de8b10c079382d050131e0"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Employee Leave Approval ">bed2a573c3de8b10c079382d050131dc</model>
+        <model_id>bed2a573c3de8b10c079382d050131dc</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_bed2a573c3de8b10c079382d050131dc</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-01 08:22:42</sys_created_on>
+        <sys_id>43d2e573c3de8b10c079382d05013134</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Employee Leave Managment">3337e71bc35ec710c079382d050131e2</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-01 08:22:42</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=43d2e573c3de8b10c079382d05013134"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Employee Leave Approval ">bed2a573c3de8b10c079382d050131dc</model>
+        <model_id>bed2a573c3de8b10c079382d050131dc</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_bed2a573c3de8b10c079382d050131dc</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-01 08:22:42</sys_created_on>
+        <sys_id>f6d2a573c3de8b10c079382d050131e0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Employee Leave Managment">3337e71bc35ec710c079382d050131e2</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-01 08:22:42</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=f6d2a573c3de8b10c079382d050131e0"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=bed2a573c3de8b10c079382d050131dc"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=bed2a573c3de8b10c079382d050131dc"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=bed2a573c3de8b10c079382d050131dc^sys_idNOT IN57d2e573c3de8b10c079382d05013167"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Employee Leave Approval ">bed2a573c3de8b10c079382d050131dc</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-01 08:22:43</sys_created_on>
+        <sys_id>57d2e573c3de8b10c079382d05013167</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-01 08:22:43</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY227jNhD9FUFPLeACuvgS5W3rZNEAaYLa3vYhSAVKGtpCacorUUrcRf69Q90sS7Lja+q8BDBJcc4cnjlD5umHyogDTL1WJ8RhoHZUnwsIOWGT5QJwWMhhm5O5nJsT7hERhEv1WoQxdFQaBvMJzBeMCFxMCYtwMAg9CNVrvaMmhMUwXkZ3Hu6E36fb5Huq+TT+frV1q2dpfcuWWwVLW7MZkATsEL7HEAlc6vkRBln+mX9xL6eVUTntznzmhcDV66fnjrogIQYSEsSP2pTArOy1lJWHLDdfYnSpSywDNNfUTcPQNOOqqzt909ENzySgabiuzlctJ9FC24oQeBXAPfBKrhqMhkC8R86W5YoZHkjG3py8Rv6/uPuVJtdRwKxcyObKn3bOVDbszgLfhceF8AOejWQ4s8mAxXP+kOGXHAMlMRMFxzgSR7gfLCRkCSJHRMez4GVUBPzq8zS7fJIFLmHlLyJE6DuxgEgeBfUZHoqdcRMFcZiiH90OH0c39l9fJsPfbkf26HY8Gd0NJ7c36lual/09ljtmCHMsdpbOWymMrz4weYA8njuIpqNGbugvxBdX+EmhzLfOSu3DgHt+ykpD8W4xFa0rvsh+m+Q1baPo3UrEQvh/3/7R1HY2eJiih1XsqaL7fUI8IBsU7dCKoquctIAWLfRU896m7XxkF3F3Ne1/knduaYeqex54wG5W26k4OZ2i3n2+iIVk64VwEdkisInn2RUe5VLE9J7cs9ze3tV2GHP8wC7Po6nwlLaSv3sfPfT6Ceuz4CbdEufpfb7lKOZKgAeHfxQ3DpEaoRSOR+/mZJozSsfAwBUVEdBvUfXX734U+XxaQV0GTTloxCzDoZiUIqUsdnRk8OdTlneT9KRGZq3MD6/x4vTS+tZ1Sh2ghjaQ1a1rpkN1baD1CPVMTXONSn03IW7ELmpCOUud71flUSpRtoMg68Tn4LVqjewkrmRdmQUJUji5mQxPA00/ETRDQquZormXK5ZizYZv1jW7LbUT3xWIlxD8wtvVHHf0RcqCFzTkAzzRIe4/0zCIuVc3Kbmn4nNltUL5Kefv5xP6Iw1C2A5gfcUlOeOK9kK4hC/P5okm1R0LuqChFZrogk7PshyXGJQO+gMw9JonrsC1Iv4UXviOBpM2EW/yxVY5JW0q3MMRjwDYcMe9AR7vi7lcW10xm/sc/vcyA24j1NBmfvpyrtnglPkeFHOn9YBG6GRV9afygfs8KRmdXlluTx8M3AG+etAFaBcconeNHrEGffOqV3OBBrxt0EULWx/yFoqWUQpkg0N8y6Yu69l/TilHIIRsXPv3c4433vQbkgWp9FR5LEpqNEGoPAT8l7vVOmUM2CrTB/GpGvsuKOTBKueF4QRi1rhZYOhfcXwttLyRbmDl4p5kNZEk67me6UkG3aueRc1246FWm/GsIG4Gf/EXkR3rJtlYgW03kl3LIGmtpo1XiAOEXRNP9W6x5fJzKlL0k5NinI8U8+gLV1GhG9+hh4D9RI0tvW0c091kTLADWrX0m0DBCQWDKD5V8v9Pgqc4S0XMAClleLPGgIqMfqyXV3tLE0qp4I8Fkt3VGz0Oh5X8WnV57asmhY94QYM3IL2eueHubNVf0G0w38ni4pvZ3rWStJXe1o623771PVt7WkXI6zrZsVudNOv2lnVc1q1N672sj29H297/LSgutNE8/wfJEbtY8B8AAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=bed2a573c3de8b10c079382d050131dc^sys_idNOT IN4bd2e573c3de8b10c079382d05013164"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Employee Leave Approval ">bed2a573c3de8b10c079382d050131dc</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-01 08:22:43</sys_created_on>
+        <sys_id>4bd2e573c3de8b10c079382d05013164</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Employee Leave Managment">3337e71bc35ec710c079382d050131e2</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-01 08:22:43</sys_updated_on>
+        <ui_id>de104d2a-28bd-4ed8-8af9-63d2b39876c7</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Yy27bOBT9FUNrx0NZD0veBTECtOgDSNJu4kCgqKuEA1pSRSqNR/C/90qiHrUT155xF5l0E4D3xXOvzxHJ3JYGj4y5MfPiKfj+lIQmIRYhnsOIZ0FozdyZRRkxxkZCV4CRObA0j3D9SEVRGcryIgeqIArMCSvyHBK12aA/4jITdP1Vh6GFPXARod+Y396NjYzmWFFBbszLLdehkAQNQWDoVYtpG6NaZ9U6SlmxQlwBb40fdOZCe0bvFujBpAoOGRvwpCCJAHHEVEgYGyuaRFSl+dqYq7xAA/YcfU7Euot44Ilq+lzRJ8n/wY2taRUXAzbG9Ay6ZaDn05jjBVX0GiszVeTduFLOQDYjiSCmhVAXQ1sT8DlTPE2aFEVD0Wanolgln5qBGF2Bwc9RSAQBWdVnhbxpK75+SL9ftSAveVJPRLcoUkZFt6JK5TwsVAWnNEBAPeIVzTKe3AdZnj7yOhmhrCb3AheTWKTfcU/J75MJZRXuCU6VTi7RvqjNX2nOqyY+YhlM3owNuZYXgkrZt4IzDL4VFZKmMd1CUE+hGUGVx3KeqXPc5RE05s1Y0z1ke7nFeio15Xq2PwWm7/jE9QNYZSJdByQQQB8hyOFbAVLtEv9D5R5dde7jVHAA0lYFNxrqFnKtgXoZ1L6fJVCnjT41Dq0Ac78CtKWXQMOdZxTgkVekAN3Wq5fAr9gPtms5+GcWW8ScmsQD1/OYTyjzXNexrZ5DiAB7oALZTSXW7nUghqweneu40S79Xw48TggHgG6F0G1y1aJ+sR0tDok/Y3K/JYzr1qhFMT1SFC+fC6b7lmRR8JutKTeWnTn/Hv1U231JOPLvXcUjdxq6PvGisygm4ZntWc4ZZUDOwDUdcCKXOab1GzRHzH3f8ch7hqQxBzG8aLWOXY0NPMeJ6gBUO6K61LBegqslVS+fO2/q/K3z5nTS8gh5Tdp6S5cutpdsMDh2/k6LPHlGAdhT1a7cVcDAc5wCDgDVKuB9g2pbANtg/w3/rT/8///z33b2Um1wde++qSxNIl4hlgMVNF9ikOdCfLktS6mo4mzieqYbz3zGCPWI6drEZA61rBCIHYJtm5vN3a5s/kup43R2QPPda74QIH81DK2y/kank4ZK6++B2qnVZp/qff/KxPZW3jdsL9div+dWVOCAqBo+8Mul0cBeGvOlkaQJLI3x0qiigopctRkjEFznqG1ludk0liKnuoA5WPbZEV3LOlKyB4iQm7X1J0tQi0HbT/HftANm0upvUcBo0Qxld0ztg6nF2cyF75xy1zqgrvTXDR+eds7JTjv7j/xO8TwKugcEHmX49TuhJu9+ANTqxL1iFgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=4bd2e573c3de8b10c079382d05013164"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=bed2a573c3de8b10c079382d050131dc"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=bed2a573c3de8b10c079382d050131dc"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=bed2a573c3de8b10c079382d050131dc"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=bed2a573c3de8b10c079382d050131dc"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_bed2a573c3de8b10c079382d050131dc</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-01 08:22:42</sys_created_on>
+        <sys_id>0fd2e573c3de8b10c079382d0501313b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Employee Leave Managment" source="x_1959069_employ_0">3337e71bc35ec710c079382d050131e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Leave Managment">3337e71bc35ec710c079382d050131e2</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-01 08:22:42</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_bed2a573c3de8b10c079382d050131dc</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-01 08:22:42</sys_created_on>
+        <sys_id>4bd2e573c3de8b10c079382d05013113</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Employee Leave Managment" source="x_1959069_employ_0">3337e71bc35ec710c079382d050131e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Leave Managment">3337e71bc35ec710c079382d050131e2</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-01 08:22:42</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_bed2a573c3de8b10c079382d050131dc"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_bed2a573c3de8b10c079382d050131dc"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>dd01e1f3c39e8b10c079382d05013116</sys_id>
+        <latest_snapshot>bed2a573c3de8b10c079382d050131dc</latest_snapshot>
+        <compiler_build>glide-zurich-07-01-2025__patch10-05-22-2026_06-12-2026_2311.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=dd01e1f3c39e8b10c079382d05013116^sys_idNOT INdfd2e573c3de8b10c079382d050131a9"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"dfd2e573c3de8b10c079382d050131a9","name":"plan","plan_signature":null}}</plan>
+        <plan_id>dd01e1f3c39e8b10c079382d05013116</plan_id>
+        <snapshot>4c53a9f3c3de8b10c079382d050131a1</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-01 08:22:44</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>dfd2e573c3de8b10c079382d050131a9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-01 08:22:44</sys_updated_on>
+        <trigger display_value="">9f015cefc3920b10c079382d0501313f</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=dd01e1f3c39e8b10c079382d05013116"/>
+</record_update>

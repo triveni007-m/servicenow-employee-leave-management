@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="INSERT_OR_UPDATE">
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field>reason</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>ignore</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-01 05:03:06</sys_created_on>
+        <sys_id>7515f83bc3d68b10c079382d05013162</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>reason</sys_name>
+        <sys_package display_value="Employee Leave Managment" source="x_1959069_employ_0">3337e71bc35ec710c079382d050131e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Leave Managment">3337e71bc35ec710c079382d050131e2</sys_scope>
+        <sys_update_name>sys_ui_policy_action_7515f83bc3d68b10c079382d05013162</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-01 05:03:06</sys_updated_on>
+        <table>x_1959069_employ_0_leave_request</table>
+        <ui_policy display_value="Show Reason for casual Leave">80d4303bc3d68b10c079382d0501312a</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>true</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=7515f83bc3d68b10c079382d05013162"/>
+</record_update>

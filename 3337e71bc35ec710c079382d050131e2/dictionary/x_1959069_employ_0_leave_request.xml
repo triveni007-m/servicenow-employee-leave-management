@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="9d08679bc35ec710c079382d050131f6" label="Leave Request" max_length="40" name="x_1959069_employ_0_leave_request" type="collection">
+        <element choice="1" label="Approval" max_length="40" name="approval" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Rejected" sequence="2" value="rejected"/>
+                <element inactive_on_update="false" label="Requested" sequence="0" value="requested"/>
+                <element inactive_on_update="false" label="Approved" sequence="1" value="approved"/>
+            </choice>
+        </element>
+        <element choice="1" label="Leave Type" max_length="40" name="leave_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Emergency Leave" sequence="4" value="emergency_leave"/>
+                <element inactive_on_update="false" label="Vacation" sequence="2" value="vacation"/>
+                <element inactive_on_update="false" label="Other" sequence="5" value="other"/>
+                <element inactive_on_update="false" label="Work From Home" sequence="3" value="work_from_home"/>
+                <element inactive_on_update="false" label="Casual Leave" sequence="1" value="casual_leave"/>
+                <element inactive_on_update="false" label="Sick Leave" sequence="0" value="sick_leave"/>
+            </choice>
+        </element>
+        <element label="Duration" max_length="40" name="duration" type="integer"/>
+        <element label="Comments" max_length="40" name="comments" type="journal_input"/>
+        <element label="Start Date" max_length="40" name="start_date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Manager" max_length="32" name="manager" reference="sys_user" type="reference"/>
+        <element label="Employee" max_length="32" name="employee" reference="sys_user" type="reference"/>
+        <element label="End Date" max_length="40" name="end_date" type="glide_date"/>
+        <element label="Reason" max_length="40" name="reason" type="string"/>
+        <index name="index">
+            <element name="employee"/>
+        </index>
+        <index name="index2">
+            <element name="manager"/>
+        </index>
+    </element>
+</database>
